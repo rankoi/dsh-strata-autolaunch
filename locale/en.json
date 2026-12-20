@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Strata auto-launch",
+    "description": "When a prompt targets a Strata model, makes sure the Strata desktop app is running and the selected model is loaded (via the app's local host API), waits for the load, and then sends the request. A DSH-triggered start closes the app window so Strata keeps running in the tray (needs Strata's minimise-to-tray preference)."
+  }
+}

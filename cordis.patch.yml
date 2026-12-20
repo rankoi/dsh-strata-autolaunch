@@ -1,0 +1,12 @@
+- insert:
+    - id: strata-autolaunch
+      name: '@local/strata-autolaunch'
+      config:
+        provider: strata
+        host: http://127.0.0.1:47831
+        models: []
+        readyTimeoutMs: 1800000
+        pollIntervalMs: 3000
+        hostWaitMs: 120000
+        hideWindow: true
+        windowHideWaitMs: 20000
